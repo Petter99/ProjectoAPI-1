@@ -1,0 +1,16 @@
+{
+  "name": "projectoapi",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Pedro e Isaac",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "uuid": "^11.1.0"
+  }
+}
